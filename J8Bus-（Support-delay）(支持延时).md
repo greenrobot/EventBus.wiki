@@ -11,7 +11,7 @@ public class J8Bus {
             this.o = o;
         }
         @Override
-        public void run() {
+        public void run(){
             post(o);
         }
     }
@@ -52,7 +52,7 @@ public class J8Bus {
             this.o = o;
         }
         @Override
-        public void run() {
+        public void run(){
             post(o);
         }
     }
